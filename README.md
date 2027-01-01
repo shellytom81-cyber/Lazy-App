@@ -18,7 +18,7 @@ A minimal, tongue-in-cheek web application designed for elite procrastinators, p
 ## 🚀 Live Demo
 
   
-👉 **[View Live Demo](https://shellytom81-cyber.github.io/Lazy-App/)**
+👉 **[Lazy App](https://shellytom81-cyber.github.io/Lazy-App/)**
 
 ---
 
@@ -50,7 +50,7 @@ Because this is a lazy app, the setup requires almost zero effort:
 Contributions are welcome... but honestly, don't rush. Take a nap first. If you still feel like opening a Pull Request tomorrow, go ahead.
 
 ---
-##Credits
+## 😏 Credits
 
 Lazily made using Google AI Studio
 
